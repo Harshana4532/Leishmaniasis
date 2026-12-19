@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.pyc
+# Original data require permission and source verification.
+data/original/*
+!data/original/README.md

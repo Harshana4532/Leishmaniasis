@@ -1,0 +1,12 @@
+-r requirements.txt
+scipy
+scikit-learn
+statsmodels
+patsy
+numba
+openpyxl
+geopandas
+shapely
+torch
+xgboost
+requests
